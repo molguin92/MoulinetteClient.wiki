@@ -10,7 +10,7 @@ java -jar moulinette.jar
 
 # Instalando Java en Windows
 1. Diríjase al siguiente URL: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-2. Descargue la versión 8u102 del Java SE Development Kit (es la segunda opción en la página),
+2. Descargue la versión más reciente del Java SE Development Kit (Java 8!),
 3. Instale la versión apropiada para su procesador (si su computador tiene menos de 5 años, lo más probable es que sea de 64 bits). Anote la dirección de instalación del Kit (e.g. ```C:\Archivos de Programa\Java\jdk1.8.065```).
 4. Diríjase a Panel de Control→Sistema→Opciones Avanzadas del Sistema →Variables de entorno...→Nueva (Variables del sistema).
 5. Como nombre, ingrese JAVA HOME, y en valor ingrese la dirección del Kit. Reemplace “Archivos de Programa” por “Progra\~1”, “Archivos de Programa(x86)” por “Progra\~2”.
