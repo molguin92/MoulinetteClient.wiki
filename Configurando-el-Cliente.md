@@ -26,9 +26,9 @@ $ sudo apt−get update
 $ sudo apt−get install oracle−java8−installer
 $ sudo apt−get install oracle−java8−set−default
 ```
-2. Abra su archivo de configuración de shell (```/home/<nombredeusuario>/.bashrc``` en la mayoría de los casos) y agregue la variable de entorno JAVA HOME de tal manera que apunte a ```/usr/lib/jvm/java-8-jdk```:
+2. Abra su archivo de configuración de shell (```/home/<nombredeusuario>/.bashrc``` en la mayoría de los casos) y agregue la variable de entorno ```JAVA_HOME``` de tal manera que apunte a ```/usr/lib/jvm/java-8-jdk```:
 ```bash
-export JAVA HOME='/usr/lib/jvm/java−8−jdk'
+export JAVA_HOME='/usr/lib/jvm/java−8−jdk'
 ```
 3. Cierre sesión y vuelva a entrar para refrescar las variables de entorno.
 
