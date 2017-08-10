@@ -13,7 +13,7 @@ java -jar moulinette.jar
 2. Descargue la versión más reciente del Java SE Development Kit (Java 8!),
 3. Instale la versión apropiada para su procesador (si su computador tiene menos de 5 años, lo más probable es que sea de 64 bits). Anote la dirección de instalación del Kit (e.g. ```C:\Archivos de Programa\Java\jdk1.8.065```).
 4. Diríjase a Panel de Control→Sistema→Opciones Avanzadas del Sistema →Variables de entorno...→Nueva (Variables del sistema).
-5. Como nombre, ingrese JAVA HOME, y en valor ingrese la dirección del Kit. Reemplace “Archivos de Programa” por “Progra\~1”, “Archivos de Programa(x86)” por “Progra\~2”.
+5. Como nombre, ingrese ```JAVA_HOME```, y en valor ingrese la dirección del Kit. Reemplace “Archivos de Programa” por “Progra\~1”, “Archivos de Programa(x86)” por “Progra\~2”.
 6. A continuación, puede instalar su entorno de desarrollo integrado (IDE) de preferencia. Eclipse e IntelliJ IDEA son los recomendados, pero puede utilizar el que usted desee.
 
 ![Configurando Variables de Entorno en Windows](http://i.imgur.com/8ImF9Vu.png)
